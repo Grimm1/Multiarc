@@ -1,0 +1,332 @@
+/* ============================================================
+   MultiArc Frontend RCON Console – Modern Glassmorphism Style
+   FINAL FIX: Width issue resolved – no horizontal overflow/squash
+   ============================================================ */
+
+/* Hide console until a server is selected */
+#rcon-console {
+    display: none;
+}
+
+#rcon-console.active {
+    display: block;
+}
+
+.multiarc-rcon-frontend {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0e0e0;
+}
+
+/* Header */
+.rcon-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.rcon-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin: 0;
+    color: #0ff;
+    text-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+.rcon-header .subtitle {
+    font-size: 18px;
+    opacity: 0.8;
+    margin-top: 8px;
+}
+
+/* Main Card */
+.rcon-main-card {
+    background: rgba(20, 20, 30, 0.7);
+
+    /* Safari support */
+    -webkit-backdrop-filter: blur(12px);
+
+    /* Standard */
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+
+
+/* Server Selector */
+.rcon-server-selector {
+    padding: 24px 30px 20px;
+    background: rgba(30, 30, 50, 0.5);
+    border-bottom: 1px solid rgba(0, 255, 255, 0.15);
+}
+
+.selector-label {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #0ff;
+}
+
+#rcon-server-select {
+    width: 100%;
+    max-width: 500px;
+    padding: 14px 16px;
+    font-size: 16px;
+    background: #111;
+    color: #fff;
+    border: 2px solid #0ff;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+#rcon-server-select:focus {
+    box-shadow: 0 0 0 4px rgba(0, 255, 255, 0.3);
+}
+
+/* Console Content */
+.rcon-console-content {
+    padding: 30px;
+}
+
+/* Top Section: Map (30%) + Players (70%) */
+.rcon-info-section {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.rcon-map-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.rcon-map-card img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 14px;
+    border: 3px solid #0ff;
+    box-shadow: 0 6px 20px rgba(0, 255, 255, 0.3);
+}
+
+#rcon-current-map h3 {
+    color: #0ff;
+    margin-bottom: 16px;
+    font-size: 22px;
+}
+
+#rcon-map-name {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #0f0;
+    font-weight: 700;
+}
+
+/* Players Card */
+.rcon-players-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.rcon-players-card h3 {
+    text-align: center;
+    margin-bottom: 16px;
+    color: #0ff;
+}
+
+#rcon-players-table {
+    flex: 1;
+    background: #000;
+    color: #0f0;
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 220px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    border: 2px solid #0ff;
+    box-shadow: 0 4px 15px rgba(0, 255, 255, 0.1);
+    overflow-y: auto;
+}
+
+/* Actions Section – Strict 50/50 columns */
+.rcon-actions-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    min-height: 520px;
+}
+
+/* Both cards – Full height, no horizontal overflow */
+.rcon-controls-card,
+.rcon-raw-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 520px;
+    background: rgba(15, 15, 25, 0.8);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    overflow: hidden; /* Critical: prevent any internal overflow from breaking grid */
+}
+
+.rcon-controls-card h3,
+.rcon-raw-card h3 {
+    color: #0ff;
+    margin: 0 0 20px 0;
+    font-size: 20px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* Controls */
+.control-group {
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.control-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #0ff;
+}
+
+.input-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.input-row select,
+.input-row input[type="text"] {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px 16px;
+    background: #111;
+    color: #fff;
+    border: 2px solid #444;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.input-row select:focus,
+.input-row input:focus {
+    border-color: #0ff;
+    box-shadow: 0 0 0 3px rgba(0, 255, 255, 0.2);
+}
+
+.action-btn {
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    min-width: 100px;
+}
+
+.action-btn.primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+.action-btn.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.action-btn.danger {
+    background: #dc3545;
+    color: white;
+}
+
+.action-btn.danger:hover {
+    background: #c82333;
+    transform: translateY(-3px);
+}
+
+.status-msg {
+    margin-top: 20px;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    color: #0f0;
+    background: rgba(0, 255, 0, 0.1);
+    border-radius: 10px;
+    min-height: 20px;
+    flex-shrink: 0;
+}
+
+/* Raw Commands – Fixed input, scrolling output */
+.command-group {
+    flex-shrink: 0;
+    margin-bottom: 16px;
+}
+
+/* Output – Constrained width + height, internal scroll only */
+#rcon-output {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;                    /* Both directions */
+    word-wrap: break-word;             /* Break long words */
+    word-break: break-all;             /* Force break very long strings */
+    white-space: pre-wrap;             /* Preserve formatting but wrap */
+    padding: 16px;
+    background: #000;
+    color: #0f0;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    border: 1px solid #0ff;
+    border-radius: 10px;
+    resize: none;
+    margin: 0;
+}
+
+/* Responsive – Stack on smaller screens */
+@media (max-width: 992px) {
+    .rcon-info-section,
+    .rcon-actions-section {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .rcon-actions-section {
+        min-height: 0;
+    }
+
+    .rcon-controls-card,
+    .rcon-raw-card {
+        min-height: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .input-row {
+        flex-direction: column;
+    }
+
+    .action-btn {
+        width: 100%;
+    }
+}

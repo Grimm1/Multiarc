@@ -1,0 +1,845 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MultiArc 1.0\n"
+"POT-Creation-Date: 2026-01-04 20:15+0000\n"
+"PO-Revision-Date: 2026-01-04 21:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ../../../wamp64/www/wp-content/plugins/multiarc\n"
+"X-Poedit-KeywordsList: __;_e;_n;_x;esc_html__;esc_attr__;esc_html_e;esc_attr_e\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: .\n"
+
+#: includes/Admin.php:104 includes/Admin.php:105 includes/Admin.php:182
+msgid "MultiArc"
+msgstr "MultiArc"
+
+#: includes/Admin.php:183
+msgid "Classic Server Monitor & RCON"
+msgstr "Monitor Server Classico & RCON"
+
+#: includes/Admin.php:188
+msgid "Add New Server"
+msgstr "Aggiungi Nuovo Server"
+
+#: includes/Admin.php:197
+msgid "Your Servers"
+msgstr "I Tuoi Server"
+
+#: includes/Admin.php:202
+#, php-format
+msgid "%d server configured"
+msgstr "%d server configurati"
+
+#: includes/Admin.php:211
+msgid "Search servers..."
+msgstr "Cerca server..."
+
+#: includes/Admin.php:214
+msgid "All Servers"
+msgstr "Tutti i Server"
+
+#: includes/Admin.php:215
+msgid "Public Only"
+msgstr "Solo Pubblici"
+
+#: includes/Admin.php:216
+msgid "Private Only"
+msgstr "Solo Privati"
+
+#: includes/Admin.php:220
+msgid "Reset"
+msgstr "Ripristina"
+
+#: includes/Admin.php:227
+msgid "Bulk Actions"
+msgstr "Azioni di Gruppo"
+
+#: includes/Admin.php:228
+msgid "Delete Selected"
+msgstr "Elimina Selezionati"
+
+#: includes/Admin.php:229
+msgid "Enable Public"
+msgstr "Rendi Pubblico"
+
+#: includes/Admin.php:230
+msgid "Disable Public"
+msgstr "Rendi Privato"
+
+#: includes/Admin.php:232
+msgid "Apply"
+msgstr "Applica"
+
+#: includes/Admin.php:240
+msgid "No servers configured yet"
+msgstr "Nessun server configurato ancora"
+
+#: includes/Admin.php:241
+msgid "Click \"Add New Server\" to get started!"
+msgstr "Fai clic su \"Aggiungi Nuovo Server\" per iniziare!"
+
+#: includes/Admin.php:252
+#, php-format
+msgid "%d server"
+msgstr "%d server"
+
+#: includes/Admin.php:261
+msgid "Select all in this game"
+msgstr "Seleziona tutti in questo gioco"
+
+#: includes/Admin.php:262
+msgid "ID"
+msgstr "ID"
+
+#: includes/Admin.php:263
+msgid "Title"
+msgstr "Titolo"
+
+#: includes/Admin.php:264
+msgid "IP:Port"
+msgstr "IP:Porta"
+
+#: includes/Admin.php:265
+msgid "Preset"
+msgstr "Preset"
+
+#: includes/Admin.php:266 templates/admin-server-form.php:71
+msgid "Public"
+msgstr "Pubblico"
+
+#: includes/Admin.php:267 includes/CssEditor.php:342
+msgid "Actions"
+msgstr "Azioni"
+
+#: includes/Admin.php:277 includes/CssEditor.php:341 includes/CssEditor.php:348
+#: templates/admin-server-form.php:64
+msgid "Default"
+msgstr "Predefinito"
+
+#: includes/Admin.php:280 includes/CssEditor.php:351
+msgid "Yes"
+msgstr "Sì"
+
+#: includes/Admin.php:280
+msgid "No"
+msgstr "No"
+
+#: includes/Admin.php:284 includes/CssEditor.php:354
+msgid "Edit"
+msgstr "Modifica"
+
+#: includes/Admin.php:285 includes/CssEditor.php:358
+#: templates/admin-server-form.php:112
+msgid "Delete"
+msgstr "Elimina"
+
+#: includes/Admin.php:298
+msgid "📋 Shortcode Usage"
+msgstr "📋 Uso dello Shortcode"
+
+#: includes/Admin.php:300
+msgid "All public servers:"
+msgstr "Tutti i server pubblici:"
+
+#: includes/Admin.php:303
+msgid "Single server by ID:"
+msgstr "Server singolo per ID:"
+
+#: includes/Admin.php:305
+msgid "Replace 123 with the ID from the table above"
+msgstr "Sostituisci 123 con l'ID della tabella sopra"
+
+#: includes/Admin.php:359 includes/Admin.php:444 includes/Admin.php:575
+#: includes/Admin.php:615 includes/RconConsole.php:381
+msgid "Permission denied"
+msgstr "Permesso negato"
+
+#: includes/Admin.php:374
+msgid "Server title is required"
+msgstr "Il titolo del server è obbligatorio"
+
+#: includes/Admin.php:379
+msgid "Invalid game selected"
+msgstr "Gioco selezionato non valido"
+
+#: includes/Admin.php:383
+msgid "Server address is required"
+msgstr "L'indirizzo del server è obbligatorio"
+
+#: includes/Admin.php:386
+msgid "Please enter a valid IP address or hostname"
+msgstr "Inserisci un indirizzo IP o hostname valido"
+
+#: includes/Admin.php:390
+msgid "Port must be between 1 and 65535"
+msgstr "La porta deve essere compresa tra 1 e 65535"
+
+#: includes/Admin.php:394
+msgid "Query port must be between 1 and 65535"
+msgstr "La porta di query deve essere compresa tra 1 e 65535"
+
+#: includes/Admin.php:421 includes/Admin.php:508 includes/CssEditor.php:801
+msgid "Database error"
+msgstr "Errore del database"
+
+#: includes/Admin.php:424
+msgid "Server saved successfully"
+msgstr "Server salvato con successo"
+
+#: includes/Admin.php:453
+msgid "Map filename and name required"
+msgstr "Nome file della mappa e nome richiesti"
+
+#: includes/Admin.php:459
+msgid "Invalid map format. Use folder/mapname (e.g., dm/mohdm1)"
+msgstr "Formato mappa non valido. Usa cartella/nomemappa (es. dm/mohdm1)"
+
+#: includes/Admin.php:477
+msgid "Invalid image type"
+msgstr "Tipo di immagine non valido"
+
+#: includes/Admin.php:480
+msgid "Image too large"
+msgstr "Immagine troppo grande"
+
+#: includes/Admin.php:511
+msgid "Custom map saved!"
+msgstr "Mappa personalizzata salvata!"
+
+#: includes/Admin.php:544
+msgid "Invalid server ID"
+msgstr "ID server non valido"
+
+#: includes/Admin.php:555
+msgid "Server not found or not public"
+msgstr "Server non trovato o non pubblico"
+
+#: includes/Admin.php:580 includes/Admin.php:622
+msgid "No servers selected"
+msgstr "Nessun server selezionato"
+
+#: includes/Admin.php:599
+#, php-format
+msgid "%d server deleted successfully"
+msgstr "%d server eliminati con successo"
+
+#: includes/Admin.php:634
+msgid "enabled as public"
+msgstr "abilitato come pubblico"
+
+#: includes/Admin.php:634
+msgid "disabled as public"
+msgstr "disabilitato come pubblico"
+
+#: includes/Admin.php:638
+#, php-format
+msgid "%1$d server %2$s"
+msgstr "%1$d server %2$s"
+
+#: includes/CssEditor.php:46 includes/CssEditor.php:317
+msgid "CSS Presets Editor"
+msgstr "Editor dei Preset CSS"
+
+#: includes/CssEditor.php:47
+msgid "CSS Editor"
+msgstr "Editor CSS"
+
+#: includes/CssEditor.php:305
+msgid "Preset saved successfully!"
+msgstr "Preset salvato con successo!"
+
+#: includes/CssEditor.php:309
+#, php-format
+msgid "Error: %s"
+msgstr "Errore: %s"
+
+#: includes/CssEditor.php:318
+msgid "Customize the look of your server monitors"
+msgstr "Personalizza l'aspetto dei tuoi monitor di server"
+
+#: includes/CssEditor.php:324
+msgid "Existing Presets"
+msgstr "Preset Esistenti"
+
+#: includes/CssEditor.php:329
+#, php-format
+msgid "%d preset available"
+msgstr "%d preset disponibili"
+
+#: includes/CssEditor.php:339 includes/CssEditor.php:634
+#: includes/Monitor.php:271 includes/RconConsole.php:412
+#: templates/admin-server-form.php:90
+msgid "Name"
+msgstr "Nome"
+
+#: includes/CssEditor.php:340 includes/CssEditor.php:387
+msgid "Slug"
+msgstr "Slug"
+
+#: includes/CssEditor.php:358
+msgid "Delete this preset?"
+msgstr "Eliminare questo preset?"
+
+#: includes/CssEditor.php:371
+msgid "Edit Preset"
+msgstr "Modifica Preset"
+
+#: includes/CssEditor.php:371
+msgid "Create New Preset"
+msgstr "Crea Nuovo Preset"
+
+#: includes/CssEditor.php:382
+msgid "Preset Name"
+msgstr "Nome Preset"
+
+#: includes/CssEditor.php:392
+msgid "Default Preset"
+msgstr "Preset Predefinito"
+
+#: includes/CssEditor.php:397
+msgid "General Appearance"
+msgstr "Aspetto Generale"
+
+#: includes/CssEditor.php:400
+msgid "Monitor Width (px)"
+msgstr "Larghezza Monitor (px)"
+
+#: includes/CssEditor.php:410
+msgid "Background Color"
+msgstr "Colore di Sfondo"
+
+#: includes/CssEditor.php:416
+msgid "Border Color"
+msgstr "Colore Bordo"
+
+#: includes/CssEditor.php:422
+msgid "Border Size (px)"
+msgstr "Spessore Bordo (px)"
+
+#: includes/CssEditor.php:431
+msgid "Border Radius (px)"
+msgstr "Raggio Bordo (px)"
+
+#: includes/CssEditor.php:440
+msgid "Text Color"
+msgstr "Colore Testo"
+
+#: includes/CssEditor.php:446
+msgid "Base Font Size (px)"
+msgstr "Dimensione Font Base (px)"
+
+#: includes/CssEditor.php:455
+msgid "Padding (px)"
+msgstr "Padding (px)"
+
+#: includes/CssEditor.php:464
+msgid "Text Sizes & Colors"
+msgstr "Dimensioni e Colori Testo"
+
+#: includes/CssEditor.php:467
+msgid "Server Name Size (px)"
+msgstr "Dimensione Nome Server (px)"
+
+#: includes/CssEditor.php:477
+msgid "Map Name Size (px)"
+msgstr "Dimensione Nome Mappa (px)"
+
+#: includes/CssEditor.php:486
+msgid "Mode Size (px)"
+msgstr "Dimensione Modalità (px)"
+
+#: includes/CssEditor.php:495
+msgid "Server Name Color"
+msgstr "Colore Nome Server"
+
+#: includes/CssEditor.php:501
+msgid "Map Band Appearance"
+msgstr "Aspetto Banda Mappa"
+
+#: includes/CssEditor.php:504
+msgid "Map Band Background"
+msgstr "Sfondo Banda Mappa"
+
+#: includes/CssEditor.php:510
+msgid "Map Band Padding (px)"
+msgstr "Padding Banda Mappa (px)"
+
+#: includes/CssEditor.php:520
+msgid "Map Band Top Border (px)"
+msgstr "Bordo Superiore Banda Mappa (px)"
+
+#: includes/CssEditor.php:530
+msgid "Map Band Top Border Color"
+msgstr "Colore Bordo Superiore Banda Mappa"
+
+#: includes/CssEditor.php:537
+msgid "Map Band Bottom Border (px)"
+msgstr "Bordo Inferiore Banda Mappa (px)"
+
+#: includes/CssEditor.php:547
+msgid "Map Band Bottom Border Color"
+msgstr "Colore Bordo Inferiore Banda Mappa"
+
+#: includes/CssEditor.php:554
+msgid "Status Indicators & Table"
+msgstr "Indicatori di Stato & Tabella"
+
+#: includes/CssEditor.php:557
+msgid "Online Status BG"
+msgstr "Sfondo Stato Online"
+
+#: includes/CssEditor.php:563
+msgid "Online Status Text"
+msgstr "Testo Stato Online"
+
+#: includes/CssEditor.php:569
+msgid "Offline Status BG"
+msgstr "Sfondo Stato Offline"
+
+#: includes/CssEditor.php:575
+msgid "Offline Status Text"
+msgstr "Testo Stato Offline"
+
+#: includes/CssEditor.php:581
+msgid "Table Header Color"
+msgstr "Colore Intestazione Tabella"
+
+#: includes/CssEditor.php:587
+msgid "Row Hover BG"
+msgstr "Sfondo Righe al Passaggio"
+
+#: includes/CssEditor.php:596
+msgid "Update Preset"
+msgstr "Aggiorna Preset"
+
+#: includes/CssEditor.php:596
+msgid "Create Preset"
+msgstr "Crea Preset"
+
+#: includes/CssEditor.php:609
+msgid "Live Preview"
+msgstr "Anteprima Live"
+
+#: includes/CssEditor.php:617 includes/Monitor.php:230
+msgid "ONLINE"
+msgstr "ONLINE"
+
+#: includes/CssEditor.php:618
+msgid "Server Name"
+msgstr "Nome Server"
+
+#: includes/CssEditor.php:619
+msgid "Call of Duty 2"
+msgstr "Call of Duty 2"
+
+#: includes/CssEditor.php:620
+msgid "IP:"
+msgstr "IP:"
+
+#: includes/CssEditor.php:627 includes/Monitor.php:257
+msgid "Map:"
+msgstr "Mappa:"
+
+#: includes/CssEditor.php:627 includes/Monitor.php:258
+msgid "Mode:"
+msgstr "Modalità:"
+
+#: includes/CssEditor.php:630
+msgid "Players (3/32)"
+msgstr "Giocatori (3/32)"
+
+#: includes/CssEditor.php:635 includes/Monitor.php:272
+#: includes/RconConsole.php:412
+msgid "Score"
+msgstr "Punteggio"
+
+#: includes/CssEditor.php:636 includes/Monitor.php:273
+#: includes/RconConsole.php:412
+msgid "Ping"
+msgstr "Ping"
+
+#: includes/CssEditor.php:688
+msgid "Insufficient permissions."
+msgstr "Permessi insufficienti."
+
+#: includes/CssEditor.php:701
+msgid "Missing required fields"
+msgstr "Campi obbligatori mancanti"
+
+#: includes/CssEditor.php:803
+msgid "Slug already exists — please choose a unique slug."
+msgstr "Slug già esistente — scegli uno slug unico."
+
+#: includes/FrontendRcon.php:67
+msgid "You do not have permission to use the RCON console."
+msgstr "Non hai il permesso di usare la console RCON."
+
+#: includes/FrontendRcon.php:74
+msgid "No servers configured yet."
+msgstr "Nessun server configurato ancora."
+
+#: includes/Monitor.php:92
+msgid "No public servers found."
+msgstr "Nessun server pubblico trovato."
+
+#: includes/Monitor.php:225
+msgid "Game icon"
+msgstr "Icona del gioco"
+
+#: includes/Monitor.php:230
+msgid "OFFLINE"
+msgstr "OFFLINE"
+
+#: includes/Monitor.php:243
+msgid "IP/Port:"
+msgstr "IP/Porta:"
+
+#: includes/Monitor.php:258
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+#: includes/Monitor.php:263
+msgid "Players"
+msgstr "Giocatori"
+
+#: includes/Monitor.php:287 includes/RconConsole.php:409
+msgid "No players online"
+msgstr "Nessun giocatore online"
+
+#: includes/Monitor.php:292
+msgid "Server is offline or unreachable"
+msgstr "Il server è offline o irraggiungibile"
+
+#: includes/Monitor.php:315
+msgid "Invalid ID"
+msgstr "ID non valido"
+
+#: includes/Monitor.php:325 includes/RconConsole.php:204
+msgid "Server not found"
+msgstr "Server non trovato"
+
+#: includes/RconConsole.php:65 includes/RconConsole.php:66
+#: includes/RconConsole.php:81 templates/frontend-rcon-console.php:9
+msgid "RCON Console"
+msgstr "Console RCON"
+
+#: includes/RconConsole.php:82
+msgid "Remote administration for your classic servers"
+msgstr "Amministrazione remota per i tuoi server classici"
+
+#: includes/RconConsole.php:88 templates/frontend-rcon-console.php:17
+msgid "Select Server"
+msgstr "Seleziona Server"
+
+#: includes/RconConsole.php:93 templates/frontend-rcon-console.php:19
+msgid "— Choose a server —"
+msgstr "— Scegli un server —"
+
+#: includes/RconConsole.php:106 includes/RconConsole.php:107
+#: templates/frontend-rcon-console.php:34
+#: templates/frontend-rcon-console.php:35
+msgid "Current Map"
+msgstr "Mappa Corrente"
+
+#: includes/RconConsole.php:112 templates/frontend-rcon-console.php:43
+msgid "Select a server to load players..."
+msgstr "Seleziona un server per caricare i giocatori..."
+
+#: includes/RconConsole.php:119
+msgid "RCON is not supported for this game"
+msgstr "RCON non è supportato per questo gioco"
+
+#: includes/RconConsole.php:120
+msgid "You can still view live server status, map, and players."
+msgstr "Puoi comunque vedere lo stato live del server, la mappa e i giocatori."
+
+#: includes/RconConsole.php:124
+msgid "Server Control"
+msgstr "Controllo Server"
+
+#: includes/RconConsole.php:127
+msgid "Change Map:"
+msgstr "Cambia Mappa:"
+
+#: includes/RconConsole.php:129 templates/frontend-rcon-console.php:55
+msgid "Change Map"
+msgstr "Cambia Mappa"
+
+#: includes/RconConsole.php:133
+msgid "Change Gametype:"
+msgstr "Cambia Modalità:"
+
+#: includes/RconConsole.php:135 templates/frontend-rcon-console.php:63
+msgid "Change Gametype"
+msgstr "Cambia Modalità"
+
+#: includes/RconConsole.php:139
+msgid "Kick Player:"
+msgstr "Espelli Giocatore:"
+
+#: includes/RconConsole.php:141 templates/frontend-rcon-console.php:74
+msgid "Kick"
+msgstr "Espelli"
+
+#: includes/RconConsole.php:145
+msgid "Ban Player:"
+msgstr "Banna Giocatore:"
+
+#: includes/RconConsole.php:147 templates/frontend-rcon-console.php:82
+msgid "Ban"
+msgstr "Banna"
+
+#: includes/RconConsole.php:151
+msgid "Change Hostname:"
+msgstr "Cambia Nome Host:"
+
+#: includes/RconConsole.php:153 templates/frontend-rcon-console.php:87
+msgid "Change Hostname"
+msgstr "Cambia Nome Host"
+
+#: includes/RconConsole.php:160
+msgid "Send Raw Command"
+msgstr "Invia Comando Grezzo"
+
+#: includes/RconConsole.php:162 templates/frontend-rcon-console.php:102
+msgid "e.g. status, say Hello, clientkick 3"
+msgstr "es. status, say Ciao, clientkick 3"
+
+#: includes/RconConsole.php:163 templates/frontend-rcon-console.php:103
+msgid "Send"
+msgstr "Invia"
+
+#: includes/RconConsole.php:175
+msgid "Frontend RCON Access via Shortcode"
+msgstr "Accesso RCON Frontend via Shortcode"
+
+#: includes/RconConsole.php:177
+msgid "Embed the full RCON console on any page or post:"
+msgstr "Incorpora la console RCON completa in qualsiasi pagina o post:"
+
+#: includes/RconConsole.php:180
+msgid "Note:"
+msgstr "Nota:"
+
+#: includes/RconConsole.php:180
+msgid "Games without RCON support (e.g., UT99, UT2004) will show status only."
+msgstr "I giochi senza supporto RCON (es. UT99, UT2004) mostreranno solo lo stato."
+
+#: includes/RconConsole.php:194
+msgid "Invalid server"
+msgstr "Server non valido"
+
+#: includes/RconConsole.php:209
+msgid "Game config not found"
+msgstr "Configurazione gioco non trovata"
+
+#: includes/RconConsole.php:298
+msgid "Missing data"
+msgstr "Dati mancanti"
+
+#: includes/RconConsole.php:308
+msgid "Server not found or no RCON password"
+msgstr "Server non trovato o senza password RCON"
+
+#: includes/RconConsole.php:325
+#, php-format
+msgid "Gametype set to %s"
+msgstr "Modalità impostata a %s"
+
+#: includes/RconConsole.php:334
+#, php-format
+msgid "Map reloaded: %s"
+msgstr "Mappa ricaricata: %s"
+
+#: includes/RconConsole.php:337
+msgid "Map restarted (fallback)"
+msgstr "Mappa riavviata (fallback)"
+
+#: includes/RconConsole.php:344 includes/RconConsole.php:351
+msgid "Command not supported"
+msgstr "Comando non supportato"
+
+#: includes/RconConsole.php:358
+msgid "RCON failed"
+msgstr "RCON fallito"
+
+#: includes/RconConsole.php:363
+msgid "Command sent"
+msgstr "Comando inviato"
+
+#: includes/RconConsole.php:389
+msgid "Missing server ID"
+msgstr "ID server mancante"
+
+#: includes/RconConsole.php:399
+msgid "Server not found or no RCON password set"
+msgstr "Server non trovato o password RCON non impostata"
+
+#: includes/RconConsole.php:409
+msgid "Server is empty."
+msgstr "Il server è vuoto."
+
+#: includes/RconConsole.php:411
+#, php-format
+msgid "Players Online (%d)"
+msgstr "Giocatori Online (%d)"
+
+#: includes/RconConsole.php:429
+msgid "Missing command"
+msgstr "Comando mancante"
+
+#: includes/RconConsole.php:435
+msgid "Failed to connect or invalid password"
+msgstr "Connessione fallita o password non valida"
+
+#: templates/admin-server-form.php:22
+msgid "Title *"
+msgstr "Titolo *"
+
+#: templates/admin-server-form.php:27
+msgid "Game *"
+msgstr "Gioco *"
+
+#: templates/admin-server-form.php:30
+msgid "— Select —"
+msgstr "— Seleziona —"
+
+#: templates/admin-server-form.php:40
+msgid "IP *"
+msgstr "IP *"
+
+#: templates/admin-server-form.php:44
+msgid "Port *"
+msgstr "Porta *"
+
+#: templates/admin-server-form.php:49
+msgid "Query Port"
+msgstr "Porta Query"
+
+#: templates/admin-server-form.php:54
+msgid "RCON Password"
+msgstr "Password RCON"
+
+#: templates/admin-server-form.php:59
+msgid "Monitor Preset"
+msgstr "Preset Monitor"
+
+#: templates/admin-server-form.php:73
+msgid "Show on frontend"
+msgstr "Mostra nel frontend"
+
+#: templates/admin-server-form.php:77
+msgid "Update Server"
+msgstr "Aggiorna Server"
+
+#: templates/admin-server-form.php:77
+msgid "Add Server"
+msgstr "Aggiungi Server"
+
+#: templates/admin-server-form.php:78
+msgid "Cancel"
+msgstr "Annulla"
+
+#: templates/admin-server-form.php:83
+msgid "Custom Maps"
+msgstr "Mappe Personalizzate"
+
+#: templates/admin-server-form.php:89
+msgid "Map"
+msgstr "Mappa"
+
+#: templates/admin-server-form.php:91
+msgid "Image"
+msgstr "Immagine"
+
+#: templates/admin-server-form.php:92 templates/admin-server-form.php:138
+msgid "Gametypes"
+msgstr "Modalità di Gioco"
+
+#: templates/admin-server-form.php:93
+msgid "Action"
+msgstr "Azione"
+
+#: templates/admin-server-form.php:106
+msgid "Map preview"
+msgstr "Anteprima Mappa"
+
+#: templates/admin-server-form.php:108
+msgid "—"
+msgstr "—"
+
+#: templates/admin-server-form.php:111
+msgid "All"
+msgstr "Tutte"
+
+#: templates/admin-server-form.php:118
+msgid "No custom maps yet."
+msgstr "Nessuna mappa personalizzata ancora."
+
+#: templates/admin-server-form.php:121
+msgid "Add Custom Map"
+msgstr "Aggiungi Mappa Personalizzata"
+
+#: templates/admin-server-form.php:130
+msgid "Filename *"
+msgstr "Nome file *"
+
+#: templates/admin-server-form.php:134
+msgid "Name *"
+msgstr "Nome *"
+
+#: templates/admin-server-form.php:145
+msgid "No gametypes configured for this game."
+msgstr "Nessuna modalità configurata per questo gioco."
+
+#: templates/admin-server-form.php:148
+msgid "Select supported gametypes (leave empty for all):"
+msgstr "Seleziona le modalità supportate (lascia vuoto per tutte):"
+
+#: templates/admin-server-form.php:162
+msgid "Image (128×128)"
+msgstr "Immagine (128×128)"
+
+#: templates/admin-server-form.php:166
+msgid "Add Map"
+msgstr "Aggiungi Mappa"
+
+#: templates/frontend-rcon-console.php:10
+msgid "Remote server administration"
+msgstr "Amministrazione server remota"
+
+#: templates/frontend-rcon-console.php:41
+msgid "Players Online"
+msgstr "Giocatori Online"
+
+#: templates/frontend-rcon-console.php:52
+msgid "Controls"
+msgstr "Controlli"
+
+#: templates/frontend-rcon-console.php:58
+#: templates/frontend-rcon-console.php:66
+#: templates/frontend-rcon-console.php:90
+msgid "Change"
+msgstr "Cambia"
+
+#: templates/frontend-rcon-console.php:71
+msgid "Kick Player"
+msgstr "Espelli Giocatore"
+
+#: templates/frontend-rcon-console.php:79
+msgid "Ban Player"
+msgstr "Banna Giocatore"
+
+#: templates/frontend-rcon-console.php:89
+msgid "Enter new hostname"
+msgstr "Inserisci nuovo nome host"
+
+#: templates/frontend-rcon-console.php:99
+msgid "Raw Commands"
+msgstr "Comandi Grezzi"

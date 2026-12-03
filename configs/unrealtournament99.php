@@ -1,0 +1,140 @@
+<?php
+return [
+    'general' => [
+        'game_name' => 'Unreal Tournament 99',
+        'detection_string' => 'Unreal Tournament',  // From hostname or game cvar
+    ],
+    'rcon_status_players' => [],  // No RCON, so unused
+    'query' => [
+        'requires_separate_qport' => true,
+        'default_qport_offset' => 1,  // Query port = game port +1
+    ],
+    'query_behavior' => [
+        'has_statusResponse_header' => false,
+        'getstatus_includes_players' => false,  // Players via indexed cvars
+    ],
+    'protocol' => [
+        'type' => 'ut99',  // Custom text pairs
+        'query_packet' => '\\status\\',
+        'rcon_packet' => '',  // No RCON
+    ],
+    'cvars' => [
+        'server_name' => 'hostname',
+        'map' => 'mapname',
+        'gametype_raw' => 'gametype',
+        'max_players' => 'maxplayers',
+    ],
+
+    'player_format' => [
+        'type' => 'indexed_cvar',
+        'max_players' => 32,
+        'name_key' => 'player_{i}',
+        'score_key' => 'frags_{i}',
+        'ping_key' => 'ping_{i}',
+        'fallback_count_cvar' => 'numplayers',
+    ],
+
+    'webrcon' => [
+        'supported' => true,
+        'default_port_offset' => 0,        // Usually same as game port (or custom ListenPort)
+        'default_username' => 'admin',
+        'uses_separate_password' => false, // Uses the same rcon_password (AdminPassword)
+    ],
+    
+    'rcon_commands' => [],  // Empty: no RCON
+         'rcon_supported' => false,
+
+    'gametype_map' => [
+        'DeathMatchPlus' => 'Deathmatch',
+        'TeamGamePlus' => 'Team Deathmatch',
+        'CTFGame' => 'Capture the Flag',
+        'Domination' => 'Domination',
+        'Assault' => 'Assault',
+        'LastManStanding' => 'Last Man Standing',
+    ],
+
+    'map_names' => [
+        // Standard UT99 maps
+        'AS-Frigate' => 'Frigate',
+        'AS-Guardia' => 'Guardia Fortress',
+        'AS-HiSpeed' => 'HiSpeed',
+        'AS-Mazon' => 'Mazon Fortress',
+        'AS-OceanFloor' => 'OceanFloor Station 5',
+        'AS-Overlord' => 'Operation Overlord',
+        'AS-Rook' => 'Rook',
+        'CTF-Beatitude' => 'Beatitude',
+        'CTF-Command' => 'The Last Command',
+        'CTF-Coret' => 'Coret Facility',
+        'CTF-Cybrosis][' => 'Cybrosis][',
+        'CTF-Darji16' => 'Darji Outpost #16-A',
+        'CTF-Dreary' => 'Dreary Outpost',
+        'CTF-EternalCave' => 'Eternal Caves',
+        'CTF-EpicBoy' => 'EpicBoy',
+        'CTF-Face' => 'Facing Worlds',
+        'CTF-Face-SE' => 'Facing Worlds Special Edition',
+        'CTF-Face][' => 'Facing Worlds ][',
+        'CTF-Gauntlet' => 'The Iron Gauntlet',
+        'CTF-HallOfGiants' => 'Hall of Giants',
+        'CTF-High' => 'High Towers',
+        'CTF-Hydro16' => 'Hydro Bases',
+        'CTF-Kosov' => 'Kosov Canyon',
+        'CTF-LavaGiant' => 'The Lava Giant',
+        'CTF-Niven' => 'Niven Experimental Lab',
+        'CTF-November' => 'November Sub Pen',
+        'CTF-Noxion16' => 'Noxion Base',
+        'CTF-Nucleus' => 'Nucleus Power Plant',
+        'CTF-Orbital' => 'Orbital Station 12',
+        'CTF-Ratchet' => 'Ratchet',
+        'DM-Agony' => 'The Pit of Agony',
+        'DM-ArcaneTemple' => 'Arcane Temple',
+        'DM-Barricade' => 'Orions Barricade',
+        'DM-Bishop' => 'Bishop',
+        'DM-Closer' => 'Closer Resolution',
+        'DM-Codex' => 'Codex of Wisdom',
+        'DM-Conveyor' => 'Conveyor',
+        'DM-Crane' => 'The Cranes',
+        'DM-Curse][' => 'Curse][',
+        'DM-Cybrosis][' => 'Cybrosis][',
+        'DM-Deck16][' => 'Deck16][',
+        'DM-Fetid' => 'Fetid Sewers',
+        'DM-Fractal' => 'Fractal Reactor',
+        'DM-Gothic' => 'Gothic Palace',
+        'DM-Grinder' => 'Grinder',
+        'DM-Grit-TOURNEY' => 'Grit',
+        'DM-HealPod][' => 'HealPod][',
+        'DM-HyperBlast' => 'HyperBlast',
+        'DM-KGalleon' => 'Koos Galleon',
+        'DM-Liandri' => 'Liandri Central Core',
+        'DM-Malevolence' => 'Malevolence',
+        'DM-Mojo][' => 'Mojo][',
+        'DM-Morbias][' => 'Morbias][',
+        'DM-Morpheus' => 'Morpheus',
+        'DM-Oblivion' => 'Oblivion',
+        'DM-Peak' => 'The Peak Monastery',
+        'DM-Phobos' => 'Phobos Moon',
+        'DM-Pressure' => 'Pressure',
+        'DM-Pyramid' => 'Floating Pyramid',
+        'DM-Shrapnel][' => 'Shrapnel][',
+        'DM-SpaceNoxx' => 'Space Noxx',
+        'DM-Stalwart' => 'Stalwart',
+        'DM-StalwartXL' => 'Stalwart XL',
+        'DM-Tempest' => 'Tempest',
+        'DM-Turbine' => 'Turbine',
+        'DM-Viridian-TOURNEY' => 'Viridian Dreams',
+        'DM-Zeto' => 'Ice Station Zeto',
+        'DOM-Bullet' => 'Bulletproof',
+        'DOM-Cidom' => 'City Domination',
+        'DOM-Cinder' => 'Cinder Foundry',
+        'DOM-Condemned' => 'Condemned',
+        'DOM-Cryptic' => 'Cryptic',
+        'DOM-Gearbolt' => 'GearBolt',
+        'DOM-Ghardhen' => 'Ghardhen',
+        'DOM-Lament' => 'Lament',
+        'DOM-Lament][' => 'Lament][',
+        'DOM-Leadworks' => 'Leadworks',
+        'DOM-MetalDream' => 'Metal Dream',
+        'DOM-Olden' => 'Olden Aquifer',
+        'DOM-Sesmar' => 'Tomb of Sesmar',
+        'DOM-WolfsBay' => 'Wolfs Bay',
+    ],
+];
